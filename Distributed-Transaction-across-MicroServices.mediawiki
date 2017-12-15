@@ -8,3 +8,4 @@ http://www.baeldung.com/transactions-across-microservices
 https://dzone.com/articles/transactions-in-microservices
 https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson
 https://medium.com/@KevinHoffman/distributed-transactions-in-a-cloud-native-microservice-world-7528f8baa8da
+http://blog.aspiresys.com/software-product-engineering/producteering/distributed-transactions-in-microservices/
