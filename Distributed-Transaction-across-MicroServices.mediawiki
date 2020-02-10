@@ -10,3 +10,9 @@ https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richa
 https://medium.com/@KevinHoffman/distributed-transactions-in-a-cloud-native-microservice-world-7528f8baa8da
 http://blog.aspiresys.com/software-product-engineering/producteering/distributed-transactions-in-microservices/
 https://www.youtube.com/watch?v=VeV3AS05b4U
+
+Distributed Transaction :
+1. Two Phase commit 
+2. Message Queue 
+
+https://medium.com/swlh/handling-transactions-in-the-microservice-world-c77b275813e0
